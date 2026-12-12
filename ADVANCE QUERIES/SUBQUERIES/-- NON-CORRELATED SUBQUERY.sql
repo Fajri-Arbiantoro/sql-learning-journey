@@ -1,0 +1,2 @@
+-- NON-CORRELATED SUBQUERY
+-- A subquery that can run independently from the main query
