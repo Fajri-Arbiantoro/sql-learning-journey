@@ -6,7 +6,7 @@
     FROM
     WHERE
 
-    UNION OR UNION ALL
+    UNION OR UNION ALL                -- Sql Server only allows UNION ALL
 
     SELECT                              -- Recursive Query
     FROM CTE_NAME_1
