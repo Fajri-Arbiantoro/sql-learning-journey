@@ -1,0 +1,7 @@
+-- Rowstore Index
+-- Definition: Organizes and stores data row by row
+-- Storage Efficiency: Less efficient in storage 
+-- Read & Write Optimization: Fair speed for read & write operations
+-- Input & Output Efficiency: Lower (retrieves all columns)
+-- Best for: OLTP (transactions) commerce, banking, financial systems, order processing
+-- Use case: High frequency transactions applications and Quick access to complete records

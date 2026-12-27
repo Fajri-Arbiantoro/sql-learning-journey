@@ -1,0 +1,7 @@
+-- Non-clustered Index
+-- Definition: Separate structure with pointers to the data
+-- Number of indexes: Multiple indexes are allowed
+-- Read performance: Slower
+-- Write performance: Faster, since physical data order is unaffected 
+-- Storage efficiency: Requires additional storage space
+-- Use case: Columns frequently used in search conditions and joins and Exact match queries

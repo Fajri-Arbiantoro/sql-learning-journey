@@ -1,0 +1,7 @@
+-- Clustered Index
+-- Definition: Physically sorts and stores rows 
+-- Number of indexes: One index per table 
+-- Read performance: Faster
+-- Write performance: Slower, due to potential data reordering 
+-- Storage efficiency: More storage efficient
+-- Use case: Unique column, Not frequently modified column, Improve range query performance

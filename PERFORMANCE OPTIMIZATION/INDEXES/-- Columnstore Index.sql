@@ -1,0 +1,7 @@
+-- Columnstore Index
+-- Definition: Organizes and stores data column by column
+-- Storage Efficiency: Highly efficient with compression
+-- Read & Write Optimization: Fast read performance, slow write performance
+-- Input & Output Efficiency: Higher (retrieves specific columns)
+-- Best for: OLAP (analytical) data warehouses, business intelligence, reporting, analytics
+-- Use case: Big data analytics, Scanning of large datasets and fast aggregation
